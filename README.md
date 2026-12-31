@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td valign="middle" width="68%">
+    <td valign="middle" width="74%">
       <p>
         Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
@@ -14,8 +14,8 @@
         <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
       </ul>
     </td>
-    <td align="center" valign="middle" width="32%">
-      <img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="230" alt="Pixel Art Coding" />
+    <td align="center" valign="middle" width="26%">
+      <img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="150" alt="Cute Coding Penguin" />
     </td>
   </tr>
 </table>
@@ -72,11 +72,9 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=your-github-username&theme=github_dark" width="100%" alt="GitHub Profile Summary" />
+  <img src="https://streak-stats.demolab.com?user=your-github-username&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="165" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=your-github-username&theme=github_dark" height="165" alt="Top Languages" />
-  &nbsp;
-  <img src="https://streak-stats.demolab.com?user=your-github-username&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=your-github-username&bg_color=0d1117&color=8b949e&line=58a6ff&point=c9d1d9&area=true&hide_border=false&border_color=30363d&custom_title=Contribution%20Graph" width="100%" alt="GitHub Activity Graph" />
 </p>
