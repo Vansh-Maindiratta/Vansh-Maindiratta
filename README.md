@@ -1,25 +1,25 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="480" alt="Pixel Art Developer Room" />
-</p>
-
-## Vansh Maindiratta
-
-**Computer Science Undergraduate** · Backend Engineering, Distributed Systems & Machine Learning
+<table>
+  <tr>
+    <td valign="middle" width="52%">
+      <h1>Vansh Maindiratta</h1>
+      <p><strong>Computer Science Undergraduate</strong></p>
+      <p>Backend Engineering, Distributed Systems &amp; Machine Learning</p>
+    </td>
+    <td align="center" valign="middle" width="48%">
+      <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="380" alt="Pixel Art Developer Room" />
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
-    <td valign="middle" width="72%">
+    <td valign="middle" width="74%">
       <p>
-        Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
+       Building backend systems and exploring Cloud & Machine Learning
       </p>
-      <ul>
-        <li><strong>Focus:</strong> Backend engineering and distributed systems</li>
-        <li><strong>Exploring:</strong> Cloud infrastructure, Linux, Redis, and Kafka</li>
-        <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
-      </ul>
     </td>
-    <td align="center" valign="middle" width="28%">
-      <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/dog/akita_run_8fps.gif" width="150" alt="Pixel Art Shiba Inu" />
+    <td align="center" valign="middle" width="26%">
+      <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="115" alt="Coding Parrot" />
     </td>
   </tr>
 </table>
