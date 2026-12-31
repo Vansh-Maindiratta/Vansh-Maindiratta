@@ -1,4 +1,4 @@
-<img align="right" src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=1f6feb&style=flat-square" alt="Profile views" />
+<img align="right" src="https://komarev.com/ghpvc/?username=your-github-username&color=1f6feb&style=flat-square" alt="Profile views" />
 
 ## Vansh Maindiratta
 
@@ -8,16 +8,16 @@
   <tr>
     <td valign="middle" width="76%">
       <p>
-        Building reliable backend services, exploring distributed architectures, and studying machine learning fundamentals.
+        Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
       <ul>
-        <li><strong>Engineering:</strong> Java, Spring Boot, Python, and React</li>
-        <li><strong>Data &amp; ML:</strong> NumPy, Pandas, Scikit-learn, and MLOps workflows</li>
-        <li><strong>Infrastructure:</strong> PostgreSQL, MongoDB, Docker, and cloud fundamentals</li>
+        <li><strong>Focus:</strong> Backend engineering and distributed systems</li>
+        <li><strong>Exploring:</strong> Cloud infrastructure, containerization, and deployment workflows</li>
+        <li><strong>Research &amp; Learning:</strong> Machine learning fundamentals and MLOps</li>
       </ul>
     </td>
     <td align="center" valign="middle" width="24%">
-      <img src="https://api.iconify.design/pixelarticons:terminal.svg?color=%2358a6ff" width="110" height="110" alt="Developer Terminal Illustration" />
+      <img src="https://api.iconify.design/pixelarticons/code.svg?color=%2358a6ff" width="105" height="105" alt="Developer Code Illustration" />
     </td>
   </tr>
 </table>
@@ -69,11 +69,5 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="160" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" height="160" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="160" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=your-github-username&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="165" alt="GitHub Streak" />
 </p>
