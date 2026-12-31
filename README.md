@@ -1,12 +1,10 @@
-<img align="right" src="https://komarev.com/ghpvc/?username=your-github-username&color=1f6feb&style=flat-square" alt="Profile views" />
-
 ## Vansh Maindiratta
 
 **Computer Science Undergraduate** · Backend Engineering, Distributed Systems & Machine Learning
 
 <table>
   <tr>
-    <td valign="middle" width="74%">
+    <td valign="middle" width="68%">
       <p>
         Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
@@ -16,8 +14,8 @@
         <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
       </ul>
     </td>
-    <td align="center" valign="middle" width="26%">
-      <img src="./assets/dev-pixel.svg" width="150" alt="Developer Pixel Workstation" />
+    <td align="center" valign="middle" width="32%">
+      <img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="230" alt="Pixel Art Coding" />
     </td>
   </tr>
 </table>
@@ -74,5 +72,11 @@
 ## GitHub Activity
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=your-github-username&theme=github_dark" width="100%" alt="GitHub Profile Summary" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=your-github-username&theme=github_dark" height="165" alt="Top Languages" />
+  &nbsp;
   <img src="https://streak-stats.demolab.com?user=your-github-username&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="165" alt="GitHub Streak" />
 </p>
