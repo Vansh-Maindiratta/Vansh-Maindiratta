@@ -1,25 +1,27 @@
 <table>
   <tr>
-    <td valign="middle" width="52%">
+    <td valign="middle" width="380">
       <h1>Vansh Maindiratta</h1>
       <p><strong>Computer Science Undergraduate</strong></p>
       <p>Backend Engineering, Distributed Systems &amp; Machine Learning</p>
     </td>
-    <td align="center" valign="middle" width="48%">
-      <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="380" alt="Pixel Art Developer Room" />
+    <td align="center" valign="middle" width="480">
+      <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="460" alt="Pixel Art Developer Room" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td valign="middle" width="74%">
+    <td valign="middle" width="380">
       <p>
-       Building backend systems and exploring Cloud & Machine Learning
+        Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
+      <ul>
+        <li><strong>Focus:</strong> Backend engineering and distributed systems</li>
+        <li><strong>Exploring:</strong> Cloud infrastructure, Linux, Redis, and Kafka</li>
+        <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
+      </ul>
     </td>
-    <td align="center" valign="middle" width="26%">
-      <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="115" alt="Coding Parrot" />
+    <td align="center" valign="middle" width="480">
+      <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/panda/brown_idle_8fps.gif" width="96" height="96" alt="Pixel Art Panda" />
     </td>
   </tr>
 </table>
@@ -28,8 +30,8 @@
 
 <table>
   <tr>
-    <td align="center" width="200"><strong>Languages</strong></td>
-    <td width="460">
+    <td align="center" width="220"><strong>Languages</strong></td>
+    <td width="640">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java" />&nbsp;&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />
