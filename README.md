@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td valign="middle" width="74%">
+    <td valign="middle" width="68%">
       <p>
         Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
@@ -14,8 +14,8 @@
         <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
       </ul>
     </td>
-    <td align="center" valign="middle" width="26%">
-      <img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="150" alt="Cute Coding Penguin" />
+    <td align="center" valign="middle" width="32%">
+      <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="230" alt="Pixel Art Coding" />
     </td>
   </tr>
 </table>
@@ -43,7 +43,8 @@
     <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="36" height="36" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="36" height="36" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" height="36" alt="Scikit-learn" title="Scikit-learn" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" height="36" alt="Scikit-learn" title="Scikit-learn" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="36" height="36" alt="Matplotlib" title="Matplotlib" />
     </td>
   </tr>
   <tr>
@@ -72,9 +73,7 @@
 ## GitHub Activity
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=your-github-username&theme=github_dark" height="165" alt="GitHub Stats" />
+  &nbsp;
   <img src="https://streak-stats.demolab.com?user=your-github-username&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="165" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=your-github-username&bg_color=0d1117&color=8b949e&line=58a6ff&point=c9d1d9&area=true&hide_border=false&border_color=30363d&custom_title=Contribution%20Graph" width="100%" alt="GitHub Activity Graph" />
 </p>
