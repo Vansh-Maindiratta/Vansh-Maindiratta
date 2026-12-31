@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="480" alt="Pixel Art Developer Room" />
+</p>
+
 ## Vansh Maindiratta
 
 **Computer Science Undergraduate** · Backend Engineering, Distributed Systems & Machine Learning
 
 <table>
   <tr>
-    <td valign="middle" width="68%">
+    <td valign="middle" width="72%">
       <p>
         Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
@@ -14,8 +18,8 @@
         <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
       </ul>
     </td>
-    <td align="center" valign="middle" width="32%">
-      <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="230" alt="Pixel Art Coding" />
+    <td align="center" valign="middle" width="28%">
+      <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/dog/akita_run_8fps.gif" width="150" alt="Pixel Art Shiba Inu" />
     </td>
   </tr>
 </table>
@@ -69,11 +73,3 @@
     </td>
   </tr>
 </table>
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=your-github-username&theme=github_dark" height="165" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://streak-stats.demolab.com?user=your-github-username&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" height="165" alt="GitHub Streak" />
-</p>
