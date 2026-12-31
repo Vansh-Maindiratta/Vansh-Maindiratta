@@ -1,27 +1,12 @@
 <table>
   <tr>
-    <td valign="middle" width="380">
-      <h1>Vansh Maindiratta</h1>
+    <td valign="middle" width="430">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=1800&pause=1000&color=58A6FF&center=false&vCenter=true&repeat=false&width=380&height=50&lines=Vansh+Maindiratta" alt="Vansh Maindiratta" />
       <p><strong>Computer Science Undergraduate</strong></p>
       <p>Backend Engineering, Distributed Systems &amp; Machine Learning</p>
     </td>
     <td align="center" valign="middle" width="480">
-      <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" width="460" alt="Pixel Art Developer Room" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle" width="380">
-      <p>
-        Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
-      </p>
-      <ul>
-        <li><strong>Focus:</strong> Backend engineering and distributed systems</li>
-        <li><strong>Exploring:</strong> Cloud infrastructure, Linux, Redis, and Kafka</li>
-        <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
-      </ul>
-    </td>
-    <td align="center" valign="middle" width="480">
-      <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/panda/brown_idle_8fps.gif" width="96" height="96" alt="Pixel Art Panda" />
+      <img src="./mario-coder.gif" width="460" alt="Pixel Art Developer Room" />
     </td>
   </tr>
 </table>
