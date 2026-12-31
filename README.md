@@ -6,18 +6,18 @@
 
 <table>
   <tr>
-    <td valign="middle" width="76%">
+    <td valign="middle" width="74%">
       <p>
         Computer Science undergraduate focused on building reliable systems and exploring how software scales in production.
       </p>
       <ul>
         <li><strong>Focus:</strong> Backend engineering and distributed systems</li>
-        <li><strong>Exploring:</strong> Cloud infrastructure, containerization, and deployment workflows</li>
-        <li><strong>Research &amp; Learning:</strong> Machine learning fundamentals and MLOps</li>
+        <li><strong>Exploring:</strong> Cloud infrastructure, Linux, Redis, and Kafka</li>
+        <li><strong>Learning:</strong> Machine learning fundamentals and MLOps workflows</li>
       </ul>
     </td>
-    <td align="center" valign="middle" width="24%">
-      <img src="https://api.iconify.design/pixelarticons/code.svg?color=%2358a6ff" width="105" height="105" alt="Developer Code Illustration" />
+    <td align="center" valign="middle" width="26%">
+      <img src="./assets/dev-pixel.svg" width="150" alt="Developer Pixel Workstation" />
     </td>
   </tr>
 </table>
@@ -26,42 +26,47 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <sub><strong>Languages</strong></sub>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="34" height="34" alt="Java" title="Java" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" title="Python" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="34" height="34" alt="JavaScript" title="JavaScript" />
-    </td>
-    <td align="center" width="33%">
-      <sub><strong>Backend</strong></sub>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="34" height="34" alt="Spring Boot" title="Spring Boot" />
-    </td>
-    <td align="center" width="33%">
-      <sub><strong>Frontend</strong></sub>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="34" height="34" alt="React" title="React" />
+    <td align="center" width="200"><strong>Languages</strong></td>
+    <td width="460">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <sub><strong>ML &amp; Data</strong></sub>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="34" height="34" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="34" height="34" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="34" height="34" alt="Scikit-learn" title="Scikit-learn" />
+    <td align="center"><strong>Backend &amp; Frontend</strong></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="36" height="36" alt="Spring Boot" title="Spring Boot" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React" title="React" />
     </td>
-    <td align="center">
-      <sub><strong>Databases</strong></sub>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="34" height="34" alt="MongoDB" title="MongoDB" />
+  </tr>
+  <tr>
+    <td align="center"><strong>ML &amp; Data</strong></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="36" height="36" alt="NumPy" title="NumPy" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="36" height="36" alt="Pandas" title="Pandas" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" height="36" alt="Scikit-learn" title="Scikit-learn" />
     </td>
-    <td align="center">
-      <sub><strong>DevOps &amp; Cloud</strong></sub>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="34" height="34" alt="Docker" title="Docker" />
+  </tr>
+  <tr>
+    <td align="center"><strong>Databases</strong></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" title="MongoDB" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>DevOps &amp; Cloud</strong></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Currently Exploring</strong></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="36" height="36" alt="Redis" title="Redis" />&nbsp;&nbsp;&nbsp;
+      <img src="https://api.iconify.design/simple-icons/apachekafka.svg?color=%23e6edf3" width="36" height="36" alt="Kafka" title="Kafka" />
     </td>
   </tr>
 </table>
